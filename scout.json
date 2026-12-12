@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-12-12T08:02:45.015840-06:00",
+  "snapshot_fetched_at": "2026-12-12T14:02:43.786603+00:00",
+  "season_started": true,
+  "min_games": 8,
+  "edge_required": 0.15,
+  "statmap_loaded": true,
+  "stat_splits_seen": {
+    "src0_split0": 338,
+    "src0_split1": 310,
+    "src0_split2": 324,
+    "src0_split3": 333,
+    "src0_split5": 2,
+    "src1_split0": 204
+  },
+  "suggestions": [
+    {
+      "bucket": "G",
+      "add": "Michael DiPietro",
+      "add_rate": 5.91,
+      "add_gp": 9,
+      "add_owned_change": 0.24,
+      "drop": "Joonas Korpisalo",
+      "drop_rate": 3.34,
+      "drop_gp": 9,
+      "gain_per_game": 2.57
+    },
+    {
+      "bucket": "F",
+      "add": "Ryan Leonard",
+      "add_rate": 2.37,
+      "add_gp": 29,
+      "add_owned_change": 0.34,
+      "drop": "Frank Nazar",
+      "drop_rate": 1.69,
+      "drop_gp": 31,
+      "gain_per_game": 0.68
+    },
+    {
+      "bucket": "F",
+      "add": "Jimmy Snuggerud",
+      "add_rate": 2.23,
+      "add_gp": 29,
+      "add_owned_change": 0.33,
+      "drop": "Robert Thomas",
+      "drop_rate": 1.86,
+      "drop_gp": 32,
+      "gain_per_game": 0.37
+    },
+    {
+      "bucket": "D",
+      "add": "Matt Roy",
+      "add_rate": 1.92,
+      "add_gp": 23,
+      "add_owned_change": 0.41,
+      "drop": "Sam Rinzel",
+      "drop_rate": 1.59,
+      "drop_gp": 32,
+      "gain_per_game": 0.33
+    }
+  ],
+  "watchlist": [
+    {
+      "bucket": "D",
+      "player": "Rasmus Sandin",
+      "rate": 1.85,
+      "gp": 2
+    }
+  ],
+  "breakouts": [
+    {
+      "bucket": "G",
+      "player": "Michael DiPietro",
+      "rate": 5.91,
+      "gp": 9,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.6,
+      "undrafted": true,
+      "percent_owned": 14.4,
+      "owned_change": 0.24
+    },
+    {
+      "bucket": "G",
+      "player": "Nico Daws",
+      "rate": 3.57,
+      "gp": 14,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.8,
+      "undrafted": true,
+      "percent_owned": 5.2,
+      "owned_change": -0.26
+    },
+    {
+      "bucket": "F",
+      "player": "Arseny Gritsyuk",
+      "rate": 2.12,
+      "gp": 32,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 223.9,
+      "undrafted": true,
+      "percent_owned": 55.5,
+      "owned_change": 1.1
+    },
+    {
+      "bucket": "F",
+      "player": "Martin Pospisil",
+      "rate": 2.04,
+      "gp": 31,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.7,
+      "undrafted": true,
+      "percent_owned": 8.6,
+      "owned_change": 0.48
+    },
+    {
+      "bucket": "F",
+      "player": "Jacob Melanson",
+      "rate": 1.92,
+      "gp": 13,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 230.0,
+      "undrafted": true,
+      "percent_owned": 1.1,
+      "owned_change": 0.16
+    },
+    {
+      "bucket": "D",
+      "player": "Matt Roy",
+      "rate": 1.92,
+      "gp": 23,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.8,
+      "undrafted": true,
+      "percent_owned": 13.1,
+      "owned_change": 0.41
+    },
+    {
+      "bucket": "F",
+      "player": "Roman Kantserov",
+      "rate": 1.86,
+      "gp": 33,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 225.9,
+      "undrafted": true,
+      "percent_owned": 45.0,
+      "owned_change": -0.84
+    },
+    {
+      "bucket": "D",
+      "player": "Ian Moore",
+      "rate": 1.85,
+      "gp": 13,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.8,
+      "undrafted": true,
+      "percent_owned": 12.2,
+      "owned_change": -0.01
+    }
+  ],
+  "roster_check": [],
+  "fetch_errors": []
+}
