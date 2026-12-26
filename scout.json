@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-26T08:02:32.518214-06:00",
+  "snapshot_fetched_at": "2026-12-26T14:02:31.411610+00:00",
+  "season_started": true,
+  "min_games": 8,
+  "edge_required": 0.15,
+  "statmap_loaded": true,
+  "stat_splits_seen": {
+    "src0_split0": 353,
+    "src0_split1": 313,
+    "src0_split2": 329,
+    "src0_split3": 344,
+    "src1_split0": 201
+  },
+  "suggestions": [
+    {
+      "bucket": "G",
+      "add": "Michael DiPietro",
+      "add_rate": 4.83,
+      "add_gp": 12,
+      "add_owned_change": -0.02,
+      "drop": "Jacob Markstrom",
+      "drop_rate": 4.12,
+      "drop_gp": 23,
+      "gain_per_game": 0.71
+    }
+  ],
+  "watchlist": [
+    {
+      "bucket": "F",
+      "player": "Jason Polin",
+      "rate": 3.3,
+      "gp": 1
+    },
+    {
+      "bucket": "D",
+      "player": "Rasmus Sandin",
+      "rate": 1.87,
+      "gp": 7
+    },
+    {
+      "bucket": "G",
+      "player": "Aleksei Kolosov",
+      "rate": 8.6,
+      "gp": 1
+    }
+  ],
+  "breakouts": [
+    {
+      "bucket": "G",
+      "player": "Michal Postava",
+      "rate": 6.23,
+      "gp": 7,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 227.0,
+      "undrafted": true,
+      "percent_owned": 23.2,
+      "owned_change": 0.53
+    },
+    {
+      "bucket": "G",
+      "player": "Michael DiPietro",
+      "rate": 4.83,
+      "gp": 12,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.0,
+      "undrafted": true,
+      "percent_owned": 15.8,
+      "owned_change": -0.02
+    },
+    {
+      "bucket": "G",
+      "player": "Ilya Nabokov",
+      "rate": 3.34,
+      "gp": 5,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.1,
+      "undrafted": true,
+      "percent_owned": 4.5,
+      "owned_change": -0.06
+    },
+    {
+      "bucket": "F",
+      "player": "Quinn Finley",
+      "rate": 2.13,
+      "gp": 6,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.4,
+      "undrafted": true,
+      "percent_owned": 3.5,
+      "owned_change": 0.69
+    },
+    {
+      "bucket": "D",
+      "player": "Simon Edvinsson",
+      "rate": 2.07,
+      "gp": 7,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 226.1,
+      "undrafted": true,
+      "percent_owned": 34.2,
+      "owned_change": 0.95
+    },
+    {
+      "bucket": "F",
+      "player": "Martin Pospisil",
+      "rate": 2.05,
+      "gp": 35,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.6,
+      "undrafted": true,
+      "percent_owned": 9.4,
+      "owned_change": 0.02
+    },
+    {
+      "bucket": "F",
+      "player": "Morgan Barron",
+      "rate": 1.87,
+      "gp": 39,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 228.8,
+      "undrafted": true,
+      "percent_owned": 14.6,
+      "owned_change": 0.29
+    },
+    {
+      "bucket": "F",
+      "player": "Michael Brandsegg-Nygard",
+      "rate": 1.84,
+      "gp": 37,
+      "projected_rate": null,
+      "lift": null,
+      "adp": 229.8,
+      "undrafted": true,
+      "percent_owned": 10.0,
+      "owned_change": -0.01
+    }
+  ],
+  "roster_check": [],
+  "fetch_errors": []
+}
